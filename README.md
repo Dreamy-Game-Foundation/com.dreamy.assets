@@ -1,5 +1,23 @@
 # Dreamy Assets
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`AssetLoader.LoadAsync`](Runtime/AssetLoader.cs)
+- [`AssetLoader.RequestAsync`](Runtime/AssetLoader.cs)
+- [`AssetLoader.LoadResource`](Runtime/AssetLoader.cs)
+- [`AssetLoader.LoadSprite`](Runtime/AssetLoader.cs)
+- [`AssetLoader.Unload`](Runtime/AssetLoader.cs)
+
+**Asmdef:** `Dreamy.Assets.Editor`, `Dreamy.Assets.Runtime`.
+
+**Dependency:** `com.unity.addressables` ≥ 2.7.2, `com.cysharp.unitask` ≥ 2.5.10, `com.dreamy.core` ≥ 1.1.2.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 Package thuộc Dreamy Game Studio. Hướng dẫn dưới đây mô tả cấu trúc, cách cài vào project và tích hợp ở root/scene.
 
 ## Cài package
